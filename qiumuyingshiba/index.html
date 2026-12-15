@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋沐影视_秋沐影视官网_秋沐影视作品与片单</title>
+<meta name="description" content="秋沐影视官方品牌站，聚焦秋沐影视的影视出品、剧集片单、制作团队与幕后故事，提供秋沐影视最新资讯、作品解读与观影指南。">
+<meta name="keywords" content="秋沐影视,影视出品,剧集片单,秋沐影视官网">
+<meta name="theme-color" content="#1f3c88">
+<link rel="canonical" href="https://www.qiumuyingshi.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "秋沐影视",
+  "alternateName": "秋沐影视文化传媒",
+  "url": "https://www.qiumuyingshi.com/",
+  "description": "秋沐影视是一家专注剧集与电影出品、内容制作与影视发行的中国影视品牌。",
+  "foundingDate": "2016-09-08",
+  "logo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=300&q=60",
+  "sameAs": ["https://weibo.com/qiumuyingshi"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-010-8888-6666",
+    "contactType": "商务合作",
+    "areaServed": "CN",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3c88;
+    --brand-2:#3a6ea5;
+    --accent:#e2a13a;
+    --accent-soft:#fdf3e1;
+    --ink:#1c2333;
+    --ink-2:#4a5468;
+    --line:#dfe4ee;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(31,60,136,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.75;
+    font-size:clamp(15px,.9rem + .25vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1.2rem;height:68px}
+  .logo{
+    font-size:1.3rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo::before{
+    content:"";width:12px;height:26px;border-radius:4px;
+    background:linear-gradient(180deg,var(--brand),var(--accent));
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:1.5rem}
+  nav.main a{
+    font-size:.95rem;color:var(--ink-2);padding:.35rem 0;position:relative;transition:color .2s;
+  }
+  nav.main a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+    background:var(--accent);transition:width .25s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand)}
+  nav.main a:hover::after,nav.main a:focus-visible::after{width:100%}
+  .burger{
+    display:none;margin-left:auto;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .6rem;cursor:pointer;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;padding:clamp(3rem,7vw,6rem) 0 clamp(3.5rem,8vw,6.5rem);
+    background:
+      radial-gradient(1100px 480px at 82% -10%,rgba(226,161,58,.40),transparent 62%),
+      linear-gradient(135deg,#16295e 0%,#1f3c88 48%,#2f5c95 100%);
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:10%;width:42vw;height:42vw;max-width:520px;max-height:520px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:2}
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;color:#ffe3b0;
+    border:1px solid rgba(255,227,176,.45);border-radius:999px;padding:.3rem .9rem;margin-bottom:1.1rem;
+  }
+  h1{font-size:clamp(1.75rem,1.1rem + 2.6vw,3rem);line-height:1.35;font-weight:800;letter-spacing:.02em}
+  h1 em{font-style:normal;color:#ffd48a}
+  .hero p.lead{margin-top:1.1rem;color:#dce6f7;max-width:38rem;font-size:clamp(.95rem,.9rem + .2vw,1.05rem)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+    font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.22s;
+  }
+  .btn-main{background:var(--accent);color:#2a1c00}
+  .btn-main:hover,.btn-main:focus-visible{background:#f0b352;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 60px rgba(0,0,0,.38);
+    border:1px solid rgba(255,255,255,.22);
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,4vw,3rem);margin-top:2.4rem;position:relative;z-index:2}
+  .hero-stats div strong{display:block;font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);color:#ffd48a;font-weight:800}
+  .hero-stats div span{font-size:.85rem;color:#c7d5ee}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(2.6rem,6vw,4.8rem) 0}
+  .sec-head{max-width:46rem;margin-bottom:clamp(1.5rem,3.5vw,2.6rem)}
+  .sec-head .tag{color:var(--brand-2);font-size:.82rem;letter-spacing:.16em;font-weight:700}
+  h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,2rem);line-height:1.4;margin-top:.4rem;color:var(--brand)}
+  .sec-head p{margin-top:.7rem;color:var(--ink-2);font-size:.96rem}
+  h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem);color:var(--ink)}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;min-width:0;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d2ea}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+  .card:hover img{transform:scale(1.045)}
+  .card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .chip{
+    align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    color:var(--brand);background:#eaf0fb;border-radius:999px;padding:.18rem .68rem;
+  }
+  .card-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+  .card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7a869c;margin-top:.4rem}
+
+  /* filter */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+  .filters button{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .filters button:hover{border-color:var(--brand-2);color:var(--brand)}
+  .filters button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+  .search-row input{
+    flex:1 1 240px;min-width:0;padding:.62rem 1rem;border-radius:12px;
+    border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+    outline:none;transition:.2s;
+  }
+  .search-row input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(58,110,165,.15)}
+  .empty{color:#7a869c;font-size:.9rem;padding:1.4rem 0;display:none}
+
+  /* about split */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+  .split h2{margin-top:.4rem}
+  .split p{color:var(--ink-2);margin-top:.9rem;font-size:.95rem}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.9rem;margin-top:1.4rem}
+  .fact{background:var(--accent-soft);border-radius:12px;padding:.85rem 1rem}
+  .fact strong{display:block;color:var(--brand);font-size:1.15rem}
+  .fact span{font-size:.82rem;color:var(--ink-2)}
+
+  /* timeline */
+  .timeline{position:relative;margin-top:1rem;padding-left:1.4rem}
+  .timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+  .tl-item{position:relative;padding:0 0 1.6rem 1.2rem}
+  .tl-item::before{content:"";position:absolute;left:-1.4rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);transform:translateX(-1px)}
+  .tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+  .tl-item h3{margin:.15rem 0 .3rem}
+  .tl-item p{font-size:.9rem;color:var(--ink-2)}
+
+  /* interaction bar */
+  .engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .engage button{
+    display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.44rem .95rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  }
+  .engage button:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f6fd}
+  .engage button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .engage button.liked{background:#fff1f1;color:#c0392b;border-color:#f2c2c2}
+  .engage button.saved{background:var(--accent-soft);color:#9a6a12;border-color:#f0d3a1}
+
+  /* reviews */
+  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;margin-bottom:1rem}
+  .review-head{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+  .avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700}
+  .review-head b{font-size:.92rem}
+  .review-head time{font-size:.78rem;color:#8a95a8}
+  .review p{font-size:.9rem;color:var(--ink-2);margin-top:.6rem}
+  .review-body{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--ink-2)}
+  .review-body.open{display:block}
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.75rem;transition:border-color .2s}
+  details.faq[open]{border-color:#c3d2ea;box-shadow:0 6px 18px rgba(31,60,136,.07)}
+  details.faq summary{cursor:pointer;font-weight:700;color:var(--brand);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";color:var(--accent);font-weight:800;font-size:1.1rem;line-height:1}
+  details.faq[open] summary::after{content:"–"}
+  details.faq p{margin-top:.65rem;font-size:.9rem;color:var(--ink-2)}
+
+  /* footer */
+  footer.site{background:#131a2c;color:#c3cddf;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer .logo{color:#fff}
+  footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.05em}
+  footer li{margin-bottom:.5rem;font-size:.88rem}
+  footer a:hover,footer a:focus-visible{color:var(--accent)}
+  .copy{border-top:1px solid #263049;margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#8a99b4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  #toTop{
+    position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:70;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 22px rgba(31,60,136,.35);
+    opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:90;
+    background:#131a2c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+    opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{max-width:560px}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.main{
+      position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 22px rgba(20,30,50,.08);
+    }
+    nav.main.open{max-height:420px}
+    nav.main ul{flex-direction:column;gap:0;padding:.4rem 0}
+    nav.main li{border-bottom:1px solid #f0f3f9}
+    nav.main a{display:block;padding:.9rem 5vw}
+    nav.main a::after{display:none}
+    .hero-stats{gap:1.4rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="秋沐影视首页">秋沐影视</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-label="展开导航" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品片单</a></li>
+        <li><a href="#about">关于秋沐</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#insight">观影解读</a></li>
+        <li><a href="#voices">观众之声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">QIUMU PICTURES · 影像有温度</span>
+        <h1 id="heroTitle">秋沐影视：把每一个普通人的故事，拍成<em>值得重看的光影</em></h1>
+        <p class="lead">秋沐影视成立于 2016 年，专注现实题材剧集与人文纪录片的出品与制作。我们相信好故事不靠喧嚣，而靠细节里的诚意——从剧本围读到后期调色，秋沐影视坚持把镜头对准生活本身。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#works">浏览秋沐影视片单</a>
+          <a class="btn btn-ghost" href="#about">了解创作团队</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28</strong><span>部出品作品</span></div>
+          <div><strong>9</strong><span>项行业提名</span></div>
+          <div><strong>1500万+</strong><span>累计点播人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70"
+             alt="秋沐影视片场灯光设备与摄影机，呈现影视制作的现场氛围" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WORKS / 作品片单</span>
+        <h2 id="worksTitle">秋沐影视出品片单，按题材筛选你想看的作品</h2>
+        <p>输入片名或关键词，或点击下方标签筛选。秋沐影视的每一部作品都标注了题材与创作年份，方便观众与发行方快速检索。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索片名，例如：长街、季节、纪录片" aria-label="搜索秋沐影视作品">
+        <button class="btn btn-main" id="clearFilter" type="button">重置筛选</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="题材筛选">
+        <button class="active" data-cat="all" type="button">全部</button>
+        <button data-cat="剧集" type="button">剧集</button>
+        <button data-cat="电影" type="button">电影</button>
+        <button data-cat="纪录" type="button">纪录片</button>
+        <button data-cat="短剧" type="button">短剧</button>
+      </div>
+
+      <div class="cards" id="workGrid">
+        <article class="card" data-cat="剧集" data-text="长街灯火 剧集 现实 家庭">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=65" alt="秋沐影视剧集《长街灯火》城市夜景剧照" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">剧集</span>
+            <h3>长街灯火</h3>
+            <p>一座老城、三条街道、四户人家的二十年。秋沐影视用 36 集篇幅记录城市更新中的人情往来，被观众称为“可以下饭的纪录片式剧集”。</p>
+            <div class="card-meta"><span>2021 · 现实家庭</span><span>36 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-text="季节来信 电影 文艺 情感">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=65" alt="秋沐影视电影《季节来信》秋季树林光影剧照" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">电影</span>
+            <h3>季节来信</h3>
+            <p>秋沐影视首部院线长片，以四季为章节讲述两代人的书信往来。影片在南方小城实景拍摄，配乐采用现场采集的雨声与蝉鸣。</p>
+            <div class="card-meta"><span>2019 · 文艺情感</span><span>112 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-text="匠人四季 纪录片 手作 人文">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=65" alt="秋沐影视纪录片《匠人四季》手作工坊的匠人工作场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">纪录片</span>
+            <h3>匠人四季</h3>
+            <p>走访十二位手作匠人，记录他们在春、夏、秋、冬里的日复一日。秋沐影视摄制组全程使用自然光，不设旁白，让声音自己说话。</p>
+            <div class="card-meta"><span>2022 · 人文纪实</span><span>8 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短剧" data-text="秋日快递 短剧 温情 都市">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=65" alt="秋沐影视短剧《秋日快递》城市街景与骑行者" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">短剧</span>
+            <h3>秋日快递</h3>
+            <p>12 集竖屏短剧，跟拍一位快递员在秋天的三十天。秋沐影视尝试以轻体量叙事切入都市日常，上线三周点播破 200 万。</p>
+            <div class="card-meta"><span>2023 · 都市温情</span><span>12 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-text="南岸旧事 剧集 年代 悬疑">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=65" alt="秋沐影视剧集《南岸旧事》江岸薄雾中的老码头" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">剧集</span>
+            <h3>南岸旧事</h3>
+            <p>秋沐影视首部年代悬疑剧，从一桩旧码头失踪案切入，讲述三代人的沉默与和解。剧本打磨历时 14 个月。</p>
+            <div class="card-meta"><span>2024 · 年代悬疑</span><span>24 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-text="银幕背后 纪录片 制作 幕后">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=65" alt="秋沐影视纪录片《银幕背后》摄影机与片场监视器画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">纪录片</span>
+            <h3>银幕背后</h3>
+            <p>秋沐影视把自己作为拍摄对象，记录一部剧从立项到播出的完整链条。剪接、录音、灯光、场记，每个岗位都被认真看见。</p>
+            <div class="card-meta"><span>2025 · 制作幕后</span><span>6 集</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的秋沐影视作品，试试更短的关键词。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="秋沐影视审片室内团队围坐讨论剧本与分镜" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag" style="color:var(--brand-2);font-size:.82rem;letter-spacing:.16em;font-weight:700">ABOUT / 关于秋沐</span>
+        <h2 id="aboutTitle">秋沐影视是谁：一支偏爱慢工出细活的创作团队</h2>
+        <p>秋沐影视是一家以剧集、电影和人文纪录片为核心的内容公司，团队规模约 120 人，设有文学策划、导演工作室、后期中心与发行部门。我们不追求一年十几部的产量，更在意每部作品能否被观众记上三年。</p>
+        <p>在秋沐影视，剧本必须经过至少三轮围读才能开机，后期调色与声音设计由内部团队完成。我们把这套流程称作“慢一步”工作法——慢一点，但站得住。</p>
+        <div class="facts">
+          <div class="fact"><strong>2016</strong><span>秋沐影视创立</span></div>
+          <div class="fact"><strong>120+</strong><span>全职创作人员</span></div>
+          <div class="fact"><strong>3 轮</strong><span>剧本围读机制</span></div>
+          <div class="fact"><strong>6 城</strong><span>长期实景拍摄地</span></div>
+        </div>
+        <div class="engage">
+          <button type="button" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">326</span></button>
+          <button type="button" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button type="button" id="copyBtn">⧉ 复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journeyTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">JOURNEY / 发展历程</span>
+        <h2 id="journeyTitle">秋沐影视的十年：从一间小工作室到稳定产出</h2>
+        <p>我们不擅长讲故事以外的事情，但愿意把走过的每一步如实写下。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2016</time>
+          <h3>秋沐影视成立</h3>
+          <p>五位主创在一间 60 平方米的办公室里成立秋沐影视，首年以短片与广告影像维持运营，同时孵化第一个剧集剧本。</p>
+        </div>
+        <div class="tl-item">
+          <time>2018</time>
+          <h3>首部剧集立项</h3>
+          <p>现实题材剧集《长街灯火》完成剧本三稿，秋沐影视首次尝试城市实景拍摄，与地方文旅部门合作取景。</p>
+        </div>
+        <div class="tl-item">
+          <time>2019</time>
+          <h3>院线电影《季节来信》上映</h3>
+          <p>秋沐影视首部院线长片公映，凭借自然光摄影与原创配乐获得行业关注，也确立了品牌偏写实的影像风格。</p>
+        </div>
+        <div class="tl-item">
+          <time>2021</time>
+          <h3>《长街灯火》播出</h3>
+          <p>36 集剧集上线，秋沐影视的“纪录片式剧集”标签被观众接受，累计点播突破 600 万。</p>
+        </div>
+        <div class="tl-item">
+          <time>2022—2023</time>
+          <h3>拓展纪录片与短剧线</h3>
+          <p>纪录片《匠人四季》与短剧《秋日快递》相继推出，秋沐影视形成长剧、电影、纪录、短剧四条内容线并行的结构。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026</time>
+          <h3>后期中心落成</h3>
+          <p>秋沐影视自建后期中心投入使用，调色、混音、剪辑全部内部完成，制作周期平均缩短 18%。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">INSIGHT / 观影解读</span>
+        <h2 id="insightTitle">秋沐影视作品解读：为什么我们坚持自然光与长镜头</h2>
+        <p>三篇创作手记，从摄影、声音与表演三个角度，解释秋沐影视作品里那些容易被忽略的细节。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=65" alt="秋沐影视摄影手记中自然光下的窗边人物剪影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">摄影手记</span>
+            <h3>让光先说话</h3>
+            <p>秋沐影视在《季节来信》中大量使用清晨与黄昏的自然光，摄影组每天只有两个两小时窗口。限制带来了统一，也带来了真实。</p>
+            <div class="card-meta"><span>阅读 4 分钟</span><span>2026-11-18</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=65" alt="秋沐影视声音设计中的录音室话筒与环境音采集设备" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">声音手记</span>
+            <h3>多录三秒环境音</h3>
+            <p>秋沐影视声音组有个习惯：每条镜头结束后多录三秒环境音。正是这些“多余的三秒”，让长街与老巷在成片里有了呼吸。</p>
+            <div class="card-meta"><span>阅读 3 分钟</span><span>2026-10-30</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=65" alt="秋沐影视表演手记中演员在片场排练走位的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">表演手记</span>
+            <h3>先生活，再表演</h3>
+            <p>开拍前十天，秋沐影视会安排演员进入真实场景生活：站柜台、跑路线、学方言。表演不是技巧展示，而是把日子过出来。</p>
+            <div class="card-meta"><span>阅读 5 分钟</span><span>2026-10-12</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voicesTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">VOICES / 观众之声</span>
+        <h2 id="voicesTitle">观众如何评价秋沐影视的作品</h2>
+        <p>以下为观众留言与观影反馈的整理，点击“展开”可查看完整评论内容。</p>
+      </div>
+
+      <div class="review">
+        <div class="review-head">
+          <span class="avatar">林</span>
+          <b>林知远</b>
+          <time>2026-11-26</time>
+        </div>
+        <p>《长街灯火》最打动我的是它对日常的耐心，秋沐影视没有把矛盾放大，而是让人物自己长大。</p>
+        <div class="engage">
+          <button type="button" class="r-like" aria-pressed="false">♡ <span>48</span></button>
+          <button type="button" class="r-toggle">展开完整评论</button>
+        </div>
+        <div class="review-body">看到第七集老巷拆迁那段，我想起了自己小时候住的地方。秋沐影视厉害在于，它不告诉你该哭，而是把细节摆在那里，让你自己心里一沉。这样的剧集现在不多见了。</div>
+      </div>
+
+      <div class="review">
+        <div class="review-head">
+          <span class="avatar">周</span>
+          <b>周明澈</b>
+          <time>2026-11-20</time>
+        </div>
+        <p>纪录片《匠人四季》没有旁白，全靠环境声和手部特写撑起情绪，秋沐影视的克制令人尊敬。</p>
+        <div class="engage">
+          <button type="button" class="r-like" aria-pressed="false">♡ <span>35</span></button>
+          <button type="button" class="r-toggle">展开完整评论</button>
+        </div>
+        <div class="review-body">第三集讲木作师傅收徒，两个人几乎不说话，只有刨花落地的声音。我反复看了两遍。秋沐影视愿意给这种安静留时间，本身就是一种态度。</div>
+      </div>
+
+      <div class="review">
+        <div class="review-head">
+          <span class="avatar">许</span>
+          <b>许南</b>
+          <time>2026-11-08</time>
+        </div>
+        <p>短剧《秋日快递》体量小但完整，节奏紧却不赶，秋沐影视在小屏幕上也没放弃质感。</p>
+        <div class="engage">
+          <button type="button" class="r-like" aria-pressed="false">♡ <span>27</span></button>
+          <button type="button" class="r-toggle">展开完整评论</button>
+        </div>
+        <div class="review-body">原本以为竖屏短剧就是快节奏爽感，没想到秋沐影视把镜头留给了等红灯、爬楼梯这些细枝末节，反而更有代入感。希望有第二季。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ / 常见问答</span>
+        <h2 id="faqTitle">关于秋沐影视的常见问题</h2>
+        <p>合作、片源与观影相关的疑问，先在这里找找答案。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>秋沐影视的作品在哪里可以观看？</summary>
+        <p>秋沐影视出品的剧集与纪录片主要在主流视频平台上线，院线电影会在公映结束后进入流媒体窗口。具体片单与上线时间以官方发布为准。</p>
+      </details>
+      <details class="faq">
+        <summary>如何向秋沐影视提交剧本或合作提案？</summary>
+        <p>秋沐影视设有专门的内容征集邮箱，接受剧集大纲、纪录片选题与短剧方案。请在提案中注明类型、体量、主创意向与联系方式，我们会在 15 个工作日内答复。</p>
+      </details>
+      <details class="faq">
+        <summary>秋沐影视是否承接品牌定制影像？</summary>
+        <p>会。秋沐影视为品牌方提供微电影、纪录短片与人物访谈等定制服务，但会保留创作标准：不虚构事实，不夸大功效，不损害观众信任。</p>
+      </details>
+      <details class="faq">
+        <summary>秋沐影视对拍摄地有什么偏好？</summary>
+        <p>我们长期在六座城市设立实景拍摄协作点，偏好有生活质感的街区与老建筑。取景过程严格遵守当地管理规定，并优先聘用本地场务与群演。</p>
+      </details>
+      <details class="faq">
+        <summary>非科班出身可以加入秋沐影视吗？</summary>
+        <p>可以。秋沐影视的招聘更看重作品集与叙事判断力，而非单一学历。剪辑、声音、制片等岗位常年开放实习名额，欢迎带着完整作品投递。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">秋沐影视</div>
+        <p style="margin-top:.8rem;font-size:.88rem;max-width:22rem">秋沐影视，专注现实题材剧集、电影与人文纪录片的内容品牌。把普通人的故事，认真拍完。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#works">作品片单</a></li>
+          <li><a href="#about">关于秋沐</a></li>
+          <li><a href="#journey">发展历程</a></li>
+          <li><a href="#insight">观影解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与联系</h4>
+        <ul>
+          <li>商务合作：bd@qiumuyingshi.com</li>
+          <li>内容征集：story@qiumuyingshi.com</li>
+          <li>电话：010-8888-6666</li>
+          <li>地址：北京市朝阳区影像产业园 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 秋沐影视文化传媒有限公司 版权所有</span>
+      <span>秋沐影视 · 作品片单 · 创作手记</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var burger=document.getElementById('burger'), nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航':'展开导航');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var filters=document.getElementById('filters'),
+      input=document.getElementById('searchInput'),
+      grid=document.getElementById('workGrid'),
+      cards=Array.prototype.slice.call(grid.querySelectorAll('.card')),
+      empty=document.getElementById('emptyTip'),
+      currentCat='all';
+
+  function apply(){
+    var q=input.value.trim().toLowerCase(), shown=0;
+    cards.forEach(function(c){
+      var okCat = currentCat==='all' || c.dataset.cat===currentCat;
+      var okText = !q || c.dataset.text.toLowerCase().indexOf(q)>-1 || c.textContent.toLowerCase().indexOf(q)>-1;
+      var show = okCat && okText;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  filters.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    filters.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    currentCat=b.dataset.cat;
+    apply();
+  });
+  input.addEventListener('input',apply);
+  document.getElementById('clearFilter').addEventListener('click',function(){
+    input.value='';currentCat='all';
+    filters.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    filters.querySelector('button[data-cat="all"]').classList.add('active');
+    apply();showToast('已重置筛选条件');
+  });
+
+  /* 点赞 & 收藏 */
+  var likeBtn=document.getElementById('likeBtn'), likeCount=document.getElementById('likeCount'), liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent = liked ? n+1 : n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    showToast(liked?'感谢点赞，秋沐影视收到你的心意':'已取消点赞');
+  });
+
+  var saveBtn=document.getElementById('saveBtn'), saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved?'已收藏本页，稍后可从浏览器书签找回':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，欢迎分享秋沐影视');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，欢迎分享秋沐影视');},fallback);
+    }else{fallback();}
+  });
+
+  /* 评论点赞与展开 */
+  document.querySelectorAll('.review').forEach(function(rev){
+    var lb=rev.querySelector('.r-like'),
+        span=lb.querySelector('span'),
+        tb=rev.querySelector('.r-toggle'),
+        body=rev.querySelector('.review-body');
+    lb.addEventListener('click',function(){
+      var on=lb.classList.toggle('on');
+      lb.setAttribute('aria-pressed',on?'true':'false');
+      var n=parseInt(span.textContent,10);
+      span.textContent = on ? n+1 : n-1;
+      lb.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+    });
+    tb.addEventListener('click',function(){
+      var open=body.classList.toggle('open');
+      tb.textContent = open ? '收起评论' : '展开完整评论';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
